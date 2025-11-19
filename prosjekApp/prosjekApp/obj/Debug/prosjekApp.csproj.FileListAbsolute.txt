@@ -1,0 +1,7 @@
+C:\Users\Gigabyte\source\repos\prosjekApp\prosjekApp\bin\Debug\prosjekApp.exe.config
+C:\Users\Gigabyte\source\repos\prosjekApp\prosjekApp\bin\Debug\prosjekApp.exe
+C:\Users\Gigabyte\source\repos\prosjekApp\prosjekApp\bin\Debug\prosjekApp.pdb
+C:\Users\Gigabyte\source\repos\prosjekApp\prosjekApp\obj\Debug\prosjekApp.csproj.AssemblyReference.cache
+C:\Users\Gigabyte\source\repos\prosjekApp\prosjekApp\obj\Debug\prosjekApp.csproj.CoreCompileInputs.cache
+C:\Users\Gigabyte\source\repos\prosjekApp\prosjekApp\obj\Debug\prosjekApp.exe
+C:\Users\Gigabyte\source\repos\prosjekApp\prosjekApp\obj\Debug\prosjekApp.pdb
